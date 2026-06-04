@@ -1,0 +1,72 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "RAG PDF Highlighter",
+  "theme": "luma",
+  "colors": {
+    "primary": "#7c7c80",
+    "light": "#151c28",
+    "dark": "#f2f2f2"
+  },
+  "favicon": "https://media.brand.dev/ed1ea708-4249-4d42-9233-93fde61f32fc.jpg",
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/MuhammadSalmanAhmad/rag-pdf-highlighter"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/MuhammadSalmanAhmad/rag-pdf-highlighter"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/microservice",
+              "guides/library-usage",
+              "guides/docker"
+            ]
+          },
+          {
+            "group": "Concepts",
+            "pages": [
+              "concepts/text-matching",
+              "concepts/rag-integration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/overview",
+              "api/highlight"
+            ]
+          },
+          {
+            "group": "Python Library",
+            "pages": [
+              "api/highlight-chunks",
+              "api/exceptions"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
